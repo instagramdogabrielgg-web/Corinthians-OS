@@ -1,0 +1,17 @@
+name: Gerar ISO
+
+on:
+  workflow_dispatch:
+
+jobs:
+  iso:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - run: docker run --privileged --rm -v "$PWD:/w" -w /w debian:trixie bash build.sh
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: corinthians-os-iso
+          path: "*.iso"
