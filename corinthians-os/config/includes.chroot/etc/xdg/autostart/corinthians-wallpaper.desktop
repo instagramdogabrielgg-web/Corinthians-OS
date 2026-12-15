@@ -1,0 +1,5 @@
+[Desktop Entry]
+Type=Application
+Name=Papel de parede do Timão
+Exec=sh -c 'test -f "$HOME/.config/.timao-wallpaper" || { corinthians-wallpaper && touch "$HOME/.config/.timao-wallpaper"; }'
+OnlyShowIn=XFCE;

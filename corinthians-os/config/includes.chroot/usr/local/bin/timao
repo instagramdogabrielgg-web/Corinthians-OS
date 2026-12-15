@@ -1,0 +1,10 @@
+#!/usr/bin/env python3
+"""Placar do Corinthians no terminal."""
+import sys
+sys.path.insert(0, "/opt/corinthians")
+import placar
+jogos, erros = placar.buscar()
+for j in jogos:
+    print(placar.linha(j))
+if not jogos:
+    print("Sem dados. Verifique a internet." if erros else "Nenhum jogo no período.")

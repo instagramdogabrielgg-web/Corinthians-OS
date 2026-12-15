@@ -1,0 +1,8 @@
+#!/bin/sh
+set -e
+chmod +x /usr/local/bin/timao /usr/local/bin/corinthians-wallpaper
+sed -i 's/^PRETTY_NAME=.*/PRETTY_NAME="Corinthians OS 1.0 (Fiel)"/' /usr/lib/os-release
+echo "Corinthians OS 1.0 - Vai, Corinthians! \n \l" > /etc/issue
+echo "Bem-vindo ao Corinthians OS. Digite 'timao' para ver o placar." > /etc/motd
+ln -sf /usr/share/zoneinfo/America/Sao_Paulo /etc/localtime
+echo America/Sao_Paulo > /etc/timezone

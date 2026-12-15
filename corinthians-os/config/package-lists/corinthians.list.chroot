@@ -1,0 +1,13 @@
+task-xfce-desktop
+python3
+python3-tk
+libnotify-bin
+xfce4-notifyd
+x11-xserver-utils
+network-manager-gnome
+firefox-esr
+firefox-esr-l10n-pt-br
+fonts-dejavu
+live-boot
+live-config
+live-config-systemd

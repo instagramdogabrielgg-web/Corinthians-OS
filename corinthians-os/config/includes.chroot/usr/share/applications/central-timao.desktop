@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Central do Timão
+Comment=Placar ao vivo, títulos e história
+Exec=python3 /opt/corinthians/central.py
+Icon=applications-games
+Categories=Utility;

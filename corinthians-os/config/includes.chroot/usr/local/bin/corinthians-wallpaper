@@ -1,0 +1,9 @@
+#!/bin/sh
+# Aplica o papel de parede em todos os monitores do XFCE.
+IMG="${1:-/usr/share/backgrounds/corinthians/listras.png}"
+sleep 4
+for m in $(xrandr | awk '/ connected/{print $1}'); do
+  p="/backdrop/screen0/monitor$m/workspace0"
+  xfconf-query -c xfce4-desktop -p "$p/last-image" -n -t string -s "$IMG"
+  xfconf-query -c xfce4-desktop -p "$p/image-style" -n -t int -s 5
+done
